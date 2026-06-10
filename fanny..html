@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login & Web Pemrograman</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+}
+
+/* ============== LOGIN ============== */
+#loginPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  color: white;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: orange;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: darkorange;
+}
+
+/* ============== HALAMAN BERANDA ============== */
+#homePage {
+  display: none;
+}
+
+nav {
+  background-color: #1e3a8a;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: yellow;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1498050108023-c5249f4df085')
+  center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h2 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: orange;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: darkorange;
+}
+
+/* Content */
+.container {
+  padding: 50px 10%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+/* Footer */
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Warna teks di homePage */
+.warna1 { color: #ff6b6b; }
+.warna2 { color: #4ecdc4; }
+.warna3 { color: #ffe66d; }
+.warna4 { color: #1a535c; }
+.warna5 { color: #ff9f1c; }
+</style>
+</head>
+<body>
+
+<!-- ========== HALAMAN LOGIN ========== -->
+<div id="loginPage">
+  <div class="login-container">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Masuk</button>
+  </div>
+</div>
+
+<!-- ========== HALAMAN BERANDA ========== -->
+<div id="homePage">
+  <!-- Navbar -->
+  <nav>
+    <h1>MyWebsite</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Tentang</a></li>
+      <li><a href="#">Layanan</a></li>
+      <li><a href="#">Galeri</a></li>
+      <li><a href="#">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Selamat Datang</h2>
+      <p>Website sederhana menggunakan HTML dan CSS</p>
+      <a href="#" class="btn">Pelajari Lebih Lanjut</a>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="container">
+    <h2>Menu Utama</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>identitas diri</h3>
+        <p>fanny fitriany yasin 24 09 2009</p>
+      </div>
+      <div class="card">
+        <h3>hobi</h3>
+        <p>Melakukan kebaikan</p>
+      </div>
+      <div class="card">
+        <h3>cita cita</h3>
+        <p>menjadi orang kaya raya</p>
+      </div>
+      <div class="card">
+        <h3>makanan minuman favorit</h3>
+        <p>seblak,mactha,bakso</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teks warna-warni dari gabungweb.html -->
+  <section class="container">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 MyWebsite | Dibuat dengan HTML & CSS</p>
+  </footer>
+</div>
+
+<script>
+function login() {
+  // Kamu bisa tambah validasi username/password di sini
+  // Contoh: if(username == "admin" && password == "123") 
+  
+  document.getElementById("loginPage").style.display = "none";
+  document.getElementById("homePage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
